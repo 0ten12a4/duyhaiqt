@@ -3,136 +3,127 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#e3f2fc">
+  <meta name="theme-color" content="#12294a">
   <meta name="description" content="Trang giới thiệu bản thân của Phùng Duy Hải - học sinh lớp 12A4 Trường THPT Hòn Gai.">
   <title>Phùng Duy Hải 12A4</title>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
-  <div class="split">
+  <nav class="quicknav" aria-label="Các phần của trang">
+    <a href="#thong-tin">Thông tin</a>
+    <a href="#so-thich">Sở thích</a>
+    <a href="#dai-hoc">Đại học</a>
+    <a href="#ket-noi">Kết nối</a>
+    <a href="#cau-lac-bo">Câu lạc bộ</a>
+  </nav>
 
-    <!-- NỬA TRÁI: ẢNH (không có gì đè lên) -->
-    <aside class="photo-pane">
-      <div class="photo-pane__frame">
-        <img src="hai.jpg" alt="Ảnh Phùng Duy Hải">
+  <!-- Đầu trang: lời chào bên trái, ảnh nhỏ bên phải -->
+  <header class="hero">
+    <div class="hero__text reveal">
+      <span class="eyebrow">Giới thiệu về bản thân</span>
+      <h1><span class="hi">Xin chào, mình là</span>Phùng Duy Hải</h1>
+      <p><span>Trang web này chứa các thông tin thú vị về mình,</span> <span>hãy cùng nhau khám phá nhé!</span></p>
+    </div>
+    <img class="hero__photo" src="hai.jpg" alt="Ảnh Phùng Duy Hải">
+  </header>
+
+  <!-- Mỗi mục là một hàng: tên mục bên trái, nội dung bên phải -->
+  <main class="rows">
+
+  <section class="block reveal" id="thong-tin">
+    <div class="block__head"><div class="num">I</div><h2>Một số thông tin cơ bản</h2></div>
+    <div>
+      <div class="facts">
+        <div class="fact"><small>Họ và tên</small><strong>Phùng Duy Hải</strong></div>
+        <div class="fact"><small>Tuổi</small><strong>17 tuổi</strong></div>
+        <div class="fact"><small>Đang học</small><strong>Lớp 12A4 · THPT Hòn Gai</strong></div>
+        <div class="fact"><small>Ngày sinh</small><strong>03/08/2009</strong></div>
+        <div class="fact fact--wide"><small>Quê hương</small><strong>Lớn lên tại vùng đất mỏ Quảng Ninh</strong></div>
       </div>
-    </aside>
+    </div>
+  </section>
 
-    <!-- NỬA PHẢI: NỘI DUNG -->
-    <main class="pane">
+  <section class="block reveal" id="so-thich">
+    <div class="block__head"><div class="num">II</div><h2>Sở thích của mình</h2></div>
+    <div class="hobbies">
+      <div class="hobby"><span>⚽</span>Đá bóng sau giờ học</div>
+      <div class="hobby"><span>🎮</span>Chơi game cùng bạn bè</div>
+    </div>
+  </section>
 
-      <nav class="quicknav" aria-label="Các phần của trang">
-        <a href="#thong-tin">Thông tin</a>
-        <a href="#so-thich">Sở thích</a>
-        <a href="#dai-hoc">Đại học</a>
-        <a href="#ket-noi">Kết nối</a>
-        <a href="#cau-lac-bo">Câu lạc bộ</a>
-      </nav>
+  <section class="block reveal" id="dai-hoc">
+    <div class="block__head"><div class="num">III</div><h2>Các trường đại học mơ ước</h2></div>
+    <div class="duo">
+      <ol class="unis">
+        <li><span class="code">NEU</span>Trường Đại học Kinh tế Quốc dân</li>
+        <li><span class="code">FTU</span>Trường Đại học Ngoại thương</li>
+        <li><span class="code">AOF</span>Học viện Tài chính</li>
+        <li><span class="code">BAV</span>Học viện Ngân hàng</li>
+      </ol>
+      <figure>
+        <video controls preload="metadata" src="hai.mp4">Trình duyệt của bạn không hỗ trợ video.</video>
+        <figcaption>Video ngắn giới thiệu về Học viện Tài chính</figcaption>
+      </figure>
+    </div>
+  </section>
 
-      <header class="intro reveal">
-        <span class="eyebrow">Giới thiệu về bản thân</span>
-        <h1><span class="hi">Xin chào, mình là</span>Phùng Duy Hải</h1>
-        <p><span>Trang web này chứa các thông tin thú vị về mình,</span> <span>hãy cùng nhau khám phá nhé!</span></p>
-        <div class="chips">
-          <span class="chip">17 tuổi</span>
-          <span class="chip">Lớp 12A4</span>
-          <span class="chip">THPT Hòn Gai</span>
-        </div>
-      </header>
+  <section class="block reveal" id="ket-noi">
+    <div class="block__head"><div class="num">IV</div><h2>Kết nối với mình</h2></div>
+    <div>
+      <div class="links">
+        <a class="link" href="https://zalo.me/0375725592" target="_blank" rel="noopener">
+          <img src="zalo.jpg" alt="Zalo"><span><b>Zalo</b><small>0375725592</small></span>
+        </a>
+        <a class="link" href="https://www.facebook.com/duyhai3809" target="_blank" rel="noopener">
+          <img src="fb.png" alt="Facebook"><span><b>Facebook</b><small>duyhai3809</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
 
-      <section class="block reveal" id="thong-tin">
-        <div class="block__head"><div class="num">I</div><h2>Một số thông tin cơ bản</h2></div>
-        <div class="card">
-          <div class="facts">
-            <div class="fact"><small>Họ và tên</small><strong>Phùng Duy Hải</strong></div>
-            <div class="fact"><small>Tuổi</small><strong>17 tuổi</strong></div>
-            <div class="fact"><small>Đang học</small><strong>Lớp 12A4 · THPT Hòn Gai</strong></div>
-            <div class="fact"><small>Ngày sinh</small><strong>03/08/2009</strong></div>
-            <div class="fact fact--wide"><small>Quê hương</small><strong>Lớn lên tại vùng đất mỏ Quảng Ninh</strong></div>
-          </div>
-        </div>
-      </section>
+  <!-- V. Câu lạc bộ: sân bóng 5 người, đội hình 2-1-2 -->
+  <section class="block block--full reveal" id="cau-lac-bo">
+    <div class="block__head"><div class="num">V</div><h2>Một số câu lạc bộ thú vị của Trường THPT Hòn Gai</h2></div>
+    <div class="lineup">
+    <div class="pitch">
+      <a class="player" href="#clb-thanhnien">
+        <img src="assets/images/clubs/thanhnien.webp" alt="Logo Đội Thanh niên xung kích THPT Hòn Gai với cánh tay giương cờ đỏ sao vàng" width="1200" height="1200" loading="lazy" decoding="async">
+        <span><b>1</b>Đội Thanh niên xung kích</span>
+      </a>
+      <a class="player" href="#clb-radio">
+        <img src="assets/images/clubs/radio.webp" alt="Logo Hòn Gai Radio chữ nâu cách điệu cùng các ngôi sao hồng" width="1200" height="1200" loading="lazy" decoding="async">
+        <span><b>2</b>Hòn Gai Radio</span>
+      </a>
+      <a class="player" href="#clb-nhay">
+        <img src="assets/images/clubs/nhay.webp" alt="Ảnh sáu thành viên Đội Nhảy tạo dáng tay trong áo đồng phục trước sân trường" width="1200" height="800" loading="lazy" decoding="async">
+        <span><b>3</b>Đội Nhảy</span>
+      </a>
+      <a class="player" href="#clb-fish">
+        <img src="assets/images/clubs/fish.webp" alt="Logo Hòn Gai Fish Club nền xanh đậm với cá heo đang nhảy" width="768" height="768" loading="lazy" decoding="async">
+        <span><b>4</b>Hòn Gai Fish Club</span>
+      </a>
+      <a class="player" href="#clb-sage">
+        <img src="assets/images/clubs/sage.webp" alt="Ảnh đại diện SAGE Club vẽ kỵ sĩ trên lưng ngựa giữa sa mạc hoàng hôn" width="960" height="960" loading="lazy" decoding="async">
+        <span><b>5</b>SAGE Club</span>
+      </a>
+    </div>
+    <ol class="squad">
+      <li id="clb-thanhnien"><b class="shirt" aria-hidden="true">1</b><div><h3>Đội Thanh niên xung kích</h3><small>Hoạt động thanh niên xung kích</small><p>Trong đội bóng luôn có người chạy không biết mệt để hỗ trợ đồng đội, và Đội Thanh niên xung kích mang đúng tinh thần đó. Tham gia hoạt động xung kích, bạn được rèn sức bền, tác phong nhanh gọn, biết lắng nghe phân công và hiểu rằng việc chung sẽ nhẹ hơn khi nhiều người cùng làm.</p></div></li>
+      <li id="clb-radio"><b class="shirt" aria-hidden="true">2</b><div><h3>Hòn Gai Radio</h3><small>Phát thanh, sáng tạo nội dung âm thanh</small><p>Bạn có thể là người thích nói, thích viết hoặc chỉ thích ngồi chỉnh âm thanh. Hòn Gai Radio là nơi phát thanh và sáng tạo nội dung âm thanh, nên kiểu nào cũng có đất dùng. Đổi lại, bạn học được cách chọn lọc thông tin, kể chuyện có đầu có cuối và phối hợp với người khác.</p></div></li>
+      <li id="clb-nhay"><b class="shirt" aria-hidden="true">3</b><div><h3>Đội Nhảy</h3><small>Nhảy hiện đại</small><p>Nhạc vừa lên là chân đã muốn nhún theo? Đội Nhảy dành cho những bạn mê nhảy hiện đại. Bạn sẽ cùng nhau tập động tác, khớp đội hình và tìm ra phong thái riêng khi biểu diễn. Nhảy giúp cơ thể khỏe khoắn, cảm nhịp tốt, xả căng thẳng và bớt ngại ngùng trước đám đông.</p></div></li>
+      <li id="clb-fish"><b class="shirt" aria-hidden="true">4</b><div><h3>Hòn Gai Fish Club</h3><small>Bơi lội</small><p>Đổi sân cỏ lấy làn nước xanh một hôm xem sao! Hòn Gai Fish Club gắn với môn bơi lội, môn vận động gần như toàn bộ cơ thể. Bơi cùng bạn bè vừa vui vừa có người góp ý động tác, giúp bạn thở đều hơn, khỏe hơn và biết cách giữ an toàn dưới nước.</p></div></li>
+      <li id="clb-sage"><b class="shirt" aria-hidden="true">5</b><div><h3>SAGE Club</h3><small>Giới tính và nâng cao nhận thức về giới</small><p>Con trai có được khóc không, con gái có hợp học kỹ thuật không? SAGE Club quan tâm đến những câu chuyện như thế về giới tính và nhận thức về giới. Tham gia câu lạc bộ, bạn tập suy nghĩ kỹ trước khi phán xét, nói ra quan điểm một cách tôn trọng và hiểu mọi người hơn.</p></div></li>
+    </ol>
+    </div>
+  </section>
 
-      <section class="block reveal" id="so-thich">
-        <div class="block__head"><div class="num">II</div><h2>Sở thích của mình</h2></div>
-        <div class="hobbies">
-          <div class="hobby"><span>⚽</span>Đá bóng sau giờ học</div>
-          <div class="hobby"><span>🎮</span>Chơi game cùng bạn bè</div>
-        </div>
-      </section>
-
-      <section class="block reveal" id="dai-hoc">
-        <div class="block__head"><div class="num">III</div><h2>Các trường đại học mơ ước</h2></div>
-        <div class="card">
-          <ol class="unis">
-            <li><span class="code">NEU</span>Trường Đại học Kinh tế Quốc dân</li>
-            <li><span class="code">FTU</span>Trường Đại học Ngoại thương</li>
-            <li><span class="code">AOF</span>Học viện Tài chính</li>
-            <li><span class="code">BAV</span>Học viện Ngân hàng</li>
-          </ol>
-          <figure>
-            <video controls preload="metadata" src="hai.mp4">Trình duyệt của bạn không hỗ trợ video.</video>
-            <figcaption>Video ngắn giới thiệu về Học viện Tài chính</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="block reveal" id="ket-noi">
-        <div class="block__head"><div class="num">IV</div><h2>Kết nối với mình</h2></div>
-        <div class="card">
-          <div class="links">
-            <a class="link" href="https://zalo.me/0375725592" target="_blank" rel="noopener">
-              <img src="zalo.jpg" alt="Zalo"><span><b>Zalo</b><small>0375725592</small></span>
-            </a>
-            <a class="link" href="https://www.facebook.com/duyhai3809" target="_blank" rel="noopener">
-              <img src="fb.png" alt="Facebook"><span><b>Facebook</b><small>duyhai3809</small></span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- V. Câu lạc bộ: sân bóng 5 người, đội hình 2-1-2 -->
-      <section class="block reveal" id="cau-lac-bo">
-        <div class="block__head"><div class="num">V</div><h2>Một số câu lạc bộ thú vị của Trường THPT Hòn Gai</h2></div>
-        <div class="pitch">
-          <a class="player" href="#clb-thanhnien">
-            <img src="assets/images/clubs/thanhnien.webp" alt="Logo Đội Thanh niên xung kích THPT Hòn Gai với cánh tay giương cờ đỏ sao vàng" width="1200" height="1200" loading="lazy" decoding="async">
-            <span><b>1</b>Đội Thanh niên xung kích</span>
-          </a>
-          <a class="player" href="#clb-radio">
-            <img src="assets/images/clubs/radio.webp" alt="Logo Hòn Gai Radio chữ nâu cách điệu cùng các ngôi sao hồng" width="1200" height="1200" loading="lazy" decoding="async">
-            <span><b>2</b>Hòn Gai Radio</span>
-          </a>
-          <a class="player" href="#clb-nhay">
-            <img src="assets/images/clubs/nhay.webp" alt="Ảnh sáu thành viên Đội Nhảy tạo dáng tay trong áo đồng phục trước sân trường" width="1200" height="800" loading="lazy" decoding="async">
-            <span><b>3</b>Đội Nhảy</span>
-          </a>
-          <a class="player" href="#clb-fish">
-            <img src="assets/images/clubs/fish.webp" alt="Logo Hòn Gai Fish Club nền xanh đậm với cá heo đang nhảy" width="768" height="768" loading="lazy" decoding="async">
-            <span><b>4</b>Hòn Gai Fish Club</span>
-          </a>
-          <a class="player" href="#clb-sage">
-            <img src="assets/images/clubs/sage.webp" alt="Ảnh đại diện SAGE Club vẽ kỵ sĩ trên lưng ngựa giữa sa mạc hoàng hôn" width="960" height="960" loading="lazy" decoding="async">
-            <span><b>5</b>SAGE Club</span>
-          </a>
-        </div>
-        <ol class="squad">
-          <li id="clb-thanhnien"><b class="shirt" aria-hidden="true">1</b><div><h3>Đội Thanh niên xung kích</h3><small>Hoạt động thanh niên xung kích</small><p>Trong đội bóng luôn có người chạy không biết mệt để hỗ trợ đồng đội, và Đội Thanh niên xung kích mang đúng tinh thần đó. Tham gia hoạt động xung kích, bạn được rèn sức bền, tác phong nhanh gọn, biết lắng nghe phân công và hiểu rằng việc chung sẽ nhẹ hơn khi nhiều người cùng làm.</p></div></li>
-          <li id="clb-radio"><b class="shirt" aria-hidden="true">2</b><div><h3>Hòn Gai Radio</h3><small>Phát thanh, sáng tạo nội dung âm thanh</small><p>Bạn có thể là người thích nói, thích viết hoặc chỉ thích ngồi chỉnh âm thanh. Hòn Gai Radio là nơi phát thanh và sáng tạo nội dung âm thanh, nên kiểu nào cũng có đất dùng. Đổi lại, bạn học được cách chọn lọc thông tin, kể chuyện có đầu có cuối và phối hợp với người khác.</p></div></li>
-          <li id="clb-nhay"><b class="shirt" aria-hidden="true">3</b><div><h3>Đội Nhảy</h3><small>Nhảy hiện đại</small><p>Nhạc vừa lên là chân đã muốn nhún theo? Đội Nhảy dành cho những bạn mê nhảy hiện đại. Bạn sẽ cùng nhau tập động tác, khớp đội hình và tìm ra phong thái riêng khi biểu diễn. Nhảy giúp cơ thể khỏe khoắn, cảm nhịp tốt, xả căng thẳng và bớt ngại ngùng trước đám đông.</p></div></li>
-          <li id="clb-fish"><b class="shirt" aria-hidden="true">4</b><div><h3>Hòn Gai Fish Club</h3><small>Bơi lội</small><p>Đổi sân cỏ lấy làn nước xanh một hôm xem sao! Hòn Gai Fish Club gắn với môn bơi lội, môn vận động gần như toàn bộ cơ thể. Bơi cùng bạn bè vừa vui vừa có người góp ý động tác, giúp bạn thở đều hơn, khỏe hơn và biết cách giữ an toàn dưới nước.</p></div></li>
-          <li id="clb-sage"><b class="shirt" aria-hidden="true">5</b><div><h3>SAGE Club</h3><small>Giới tính và nâng cao nhận thức về giới</small><p>Con trai có được khóc không, con gái có hợp học kỹ thuật không? SAGE Club quan tâm đến những câu chuyện như thế về giới tính và nhận thức về giới. Tham gia câu lạc bộ, bạn tập suy nghĩ kỹ trước khi phán xét, nói ra quan điểm một cách tôn trọng và hiểu mọi người hơn.</p></div></li>
-        </ol>
-      </section>
-
-      <footer>© 2026 Phùng Duy Hải · Cảm ơn bạn đã ghé thăm!</footer>
-    </main>
-  </div>
+    <footer>© 2026 Phùng Duy Hải · Cảm ơn bạn đã ghé thăm!</footer>
+  </main>
 
   <script>
     (function () {
