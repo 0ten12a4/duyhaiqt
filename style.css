@@ -118,6 +118,38 @@ figcaption { margin-top: 8px; color: var(--navy-soft); font-size: .92rem; }
 .link small { color: var(--navy-soft); font-weight: 600; }
 .link:hover small { color: #e8f1ff; }
 
+/* Câu lạc bộ: sân bóng 5 người (đội hình 2-1-2) + danh sách theo số áo */
+#cau-lac-bo h2 { text-wrap: balance; }
+.pitch {
+  position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; padding: clamp(40px, 7vw, 58px) clamp(16px, 3vw, 34px);
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(26px, 3vw, 38px) 12px; justify-items: center;
+  background: repeating-linear-gradient(var(--ocean-dark) 0 84px, #2468cc 84px 168px); box-shadow: var(--shadow);
+}
+/* vạch sân: biên + vạch giữa, vòng tròn giữa sân, hai vòng cấm */
+.pitch::before { content: ""; position: absolute; z-index: -1; inset: 14px; border: 2px solid rgba(255, 255, 255, .6); border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, .6), rgba(255, 255, 255, .6)) center / 100% 2px no-repeat; }
+.pitch::after {
+  content: ""; position: absolute; z-index: -1; inset: 14px;
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 148px, rgba(255, 255, 255, .6) 149px 150px, transparent 151px),
+    radial-gradient(circle at 50% 0, transparent 0 78px, rgba(255, 255, 255, .6) 79px 80px, transparent 81px),
+    radial-gradient(circle at 50% 100%, transparent 0 78px, rgba(255, 255, 255, .6) 79px 80px, transparent 81px);
+}
+.player { display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 100%; min-width: 0; transition: transform .25s; }
+.player:hover { transform: translateY(-6px); }
+.player img { display: block; width: auto; height: clamp(112px, 12vw, 176px); max-width: 100%; object-fit: contain; border: 4px solid #fff; border-radius: 22px; background: #fff; box-shadow: 0 10px 22px rgba(18, 41, 74, .35); }
+.player:nth-child(3) { grid-column: 1 / -1; }
+.player:nth-child(3) img { height: auto; width: clamp(210px, 23vw, 330px); }
+.player span { display: flex; align-items: center; gap: 8px; padding: 4px 14px 4px 4px; border-radius: 18px; background: #fff; font-weight: 800; font-size: .92rem; line-height: 1.25; box-shadow: 0 4px 12px rgba(18, 41, 74, .25); }
+.player b { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--sun); }
+.squad { list-style: none; margin-top: 14px; }
+.squad li { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 18px; padding: 20px 14px; border-bottom: 2px dashed rgba(18, 41, 74, .16); border-radius: 18px; scroll-margin-top: 76px; transition: background .4s; }
+.squad li:last-child { border-bottom: 0; }
+.squad li:target { background: var(--sun-light); }
+.shirt { width: 58px; height: 54px; display: grid; place-items: center; padding-top: 4px; font-size: 1.35rem; font-weight: 800; line-height: 1; color: #fff; background: var(--navy); clip-path: polygon(28% 0, 38% 9%, 62% 9%, 72% 0, 100% 22%, 87% 46%, 77% 39%, 77% 100%, 23% 100%, 23% 39%, 13% 46%, 0 22%); }
+.squad li:nth-child(even) .shirt { background: var(--ocean-dark); }
+.squad h3 { font-size: 1.22rem; font-weight: 800; line-height: 1.3; }
+.squad small { display: block; color: var(--ocean-dark); font-weight: 700; font-size: .9rem; margin: 2px 0 6px; }
+
 footer { margin-top: 40px; color: var(--navy-soft); font-size: .92rem; font-weight: 600; }
 
 /* ---------- Hiệu ứng xuất hiện (chỉ nửa phải, không đụng tới ảnh) ---------- */
@@ -126,10 +158,14 @@ footer { margin-top: 40px; color: var(--navy-soft); font-size: .92rem; font-weig
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
-  .hobby, .unis li, .link { transition: none; }
+  .hobby, .unis li, .link, .player, .squad li { transition: none; }
 }
 
 /* ---------- Máy tính bảng / điện thoại ---------- */
+@media (max-width: 1100px) {
+  .quicknav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .quicknav a { flex: none; }
+}
 @media (max-width: 900px) {
   .split { grid-template-columns: 1fr; }
   .photo-pane { position: static; height: auto; padding: 16px 16px 0; }
@@ -140,4 +176,11 @@ footer { margin-top: 40px; color: var(--navy-soft); font-size: .92rem; font-weig
   .facts, .hobbies, .links { grid-template-columns: 1fr; }
   .card { padding: 20px; }
   .quicknav a { padding: 6px 12px; font-size: .8rem; }
+  .player span { font-size: .82rem; }
+  .pitch::after { background:
+    radial-gradient(circle at 50% 50%, transparent 0 118px, rgba(255, 255, 255, .6) 119px 120px, transparent 121px),
+    radial-gradient(circle at 50% 0, transparent 0 58px, rgba(255, 255, 255, .6) 59px 60px, transparent 61px),
+    radial-gradient(circle at 50% 100%, transparent 0 58px, rgba(255, 255, 255, .6) 59px 60px, transparent 61px); }
+  .squad li { grid-template-columns: 46px minmax(0, 1fr); gap: 14px; padding: 18px 8px; }
+  .shirt { width: 46px; height: 43px; font-size: 1.1rem; }
 }
