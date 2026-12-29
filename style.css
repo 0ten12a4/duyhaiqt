@@ -119,6 +119,7 @@ figcaption { margin-top: 8px; color: var(--navy-soft); font-size: .92rem; }
 .link:hover small { color: #e8f1ff; }
 
 /* Câu lạc bộ: sân bóng 5 người (đội hình 2-1-2) + danh sách theo số áo */
+#cau-lac-bo { scroll-margin-top: 98px; }
 #cau-lac-bo h2 { text-wrap: balance; }
 .pitch {
   position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; padding: clamp(40px, 7vw, 58px) clamp(16px, 3vw, 34px);
